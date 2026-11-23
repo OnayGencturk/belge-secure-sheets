@@ -8,6 +8,8 @@ Turn a working list into calculations, useful summaries and a report you can exp
 
 ## Explore the workspace
 
+Part of the Belge Secure family. [Explore the shared Office workspace and its working views](https://github.com/OnayGencturk/belge-secure-office/blob/main/docs/WORKSPACE-VIEWS.md).
+
 ![Belge Secure Sheets, light interface](docs/images/sheets-windows.jpg)
 
 A synthetic project budget in Sheets.

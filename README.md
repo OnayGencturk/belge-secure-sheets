@@ -12,7 +12,7 @@ Part of the Belge Secure family. [Explore the shared Office workspace and its wo
 
 ![Belge Secure Sheets, light interface](docs/images/sheets-windows.jpg)
 
-A synthetic project budget in Sheets.
+A project budget in Sheets.
 
 <details>
 <summary>Sheets: dark interface</summary>
@@ -51,6 +51,14 @@ These are deliberate transfers that you control. Your workbook, report and prese
 
 Choose Sheets when the calculation and the handling of its file both matter: cleaning, controlled input, analysis and reporting, with local storage and Bsecure protection available in the same workspace.
 
+## Keep the figures moving and the workbook in the right place.
+
+Choose a template with a visual preview for a budget, invoice, schedule or other recurring workbook. Keep worksheet data, calculations and output choices together, and use the shared tabbed settings for editing, appearance, working methods and product information.
+
+Personal local work, administrator-managed Business local work and Library work use the same editor. Sign in to a separate Library server, choose an authorised area, open the workbook and save changes back. Supported background saves and transfers leave editing available; follow the workbook's save status before closing.
+
+[Working methods and Library](https://github.com/OnayGencturk/belge-secure-office/blob/main/docs/LIBRARY.md) · [Settings and appearance](https://github.com/OnayGencturk/belge-secure-office/blob/main/docs/SETTINGS.md).
+
 ## Part of the Belge Secure family
 
 Use Belge Secure Sheets on its own or alongside the [Office workspace](https://github.com/OnayGencturk/belge-secure-office). The five document editors can work as tabs in one Office window.
@@ -75,6 +83,8 @@ The supported workflow changes one numeric input for a numeric formula on the sa
 With encrypted work enabled, supported saves and autosaves use Bsecure. The Office document-saving limit is separate from Encryptor’s large-file limit. Use the correct password when reopening the workbook.
 
 </details>
+
+[Working methods and settings](docs/WORKING-METHODS.md)
 
 ## Use and support
 

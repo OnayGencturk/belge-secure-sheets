@@ -55,6 +55,12 @@ These are deliberate transfers that you control. Your workbook, report and prese
 
 Choose Sheets when the calculation and the handling of its file both matter: cleaning, controlled input, analysis and reporting, with local storage and Bsecure protection available in the same workspace.
 
+## Control access to a workbook and its exports
+
+Use Bsecure for supported working copies and autosaves when encrypted work is enabled. An XLSX, CSV or PDF export in its ordinary format is a separate output. Review the contents and destination before sharing it. Business can restrict supported save and output destinations. In Library, readers can open worksheets they can access, and saving changes back requires editing permission.
+
+[How protection works across the Belge Secure family](https://github.com/OnayGencturk/belge-secure-office/blob/main/docs/SECURITY-AND-PRIVACY.md).
+
 ## Keep the figures moving and the workbook in the right place.
 
 Choose a template with a visual preview for a budget, invoice, schedule or other recurring workbook. Keep worksheet data, calculations and output choices together, and use the shared tabbed settings for editing, appearance, working methods and product information.
